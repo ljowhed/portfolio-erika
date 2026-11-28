@@ -46,9 +46,19 @@ const { data } = useLanguage()
               </span>
             </div>
 
-            <p class="text-sky-400/90 text-sm font-semibold mb-3">
-              {{ edu.degree }} • {{ edu.major }}
-            </p>
+          <div class="flex flex-wrap items-center gap-2 mb-3">
+  <p class="text-sky-400/90 text-sm font-semibold">
+    {{ edu.degree }} • {{ edu.major }}
+  </p>
+  
+  <!-- Badge IPK Menawan -->
+  <span 
+    v-if="edu.gpa" 
+    class="px-2.5 py-0.5 rounded-full text-xs font-semibold bg-emerald-500/10 text-emerald-400 border border-emerald-500/30 shadow-sm"
+  >
+    {{ edu.gpa }}
+  </span>
+</div>
 
             <p class="text-slate-400 text-sm leading-relaxed">
               {{ edu.description }}
